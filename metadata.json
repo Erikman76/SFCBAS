@@ -1,0 +1,6 @@
+{
+  "name": "San Francisco CBAS",
+  "description": "San Francisco Community-Based Adult Services (CBAS) Adult Day Health Center website with state compliance guidelines, program services, eligibility checker, intake procedures, and location directions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
